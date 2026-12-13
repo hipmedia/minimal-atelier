@@ -1,6 +1,3 @@
-// ============================================================
-// MINIMAL ATELIER — AVATAR DASHBOARD, ADMIN LOCK & DRIVE FILTER
-// ============================================================
 
 function refreshIcons() {
     try {
@@ -13,14 +10,14 @@ function refreshIcons() {
 }
 
 const DEMO_PHOTOS = [
-    { id: 'demo_01', name: 'MINIMAL_0101.JPG', baseName: 'MINIMAL_0101', folderName: '01. Lễ Gia Tiên', thumbUrl: '[https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80](https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=90](https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=90](https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=90)' },
-    { id: 'demo_02', name: 'MINIMAL_0102.JPG', baseName: 'MINIMAL_0102', folderName: '01. Lễ Gia Tiên', thumbUrl: '[https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80](https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90](https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90](https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90)' },
-    { id: 'demo_03', name: 'MINIMAL_0103.JPG', baseName: 'MINIMAL_0103', folderName: '01. Lễ Gia Tiên', thumbUrl: '[https://images.unsplash.com/photo-1606800052052-a08af7148866?w=700&q=80](https://images.unsplash.com/photo-1606800052052-a08af7148866?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=90](https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=90](https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=90)' },
-    { id: 'demo_04', name: 'MINIMAL_0104.JPG', baseName: 'MINIMAL_0104', folderName: '01. Lễ Gia Tiên', thumbUrl: '[https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=700&q=80](https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=90](https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=90](https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=90)' },
-    { id: 'demo_05', name: 'MINIMAL_0201.JPG', baseName: 'MINIMAL_0201', folderName: '02. Ngoại Cảnh', thumbUrl: '[https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=700&q=80](https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=90](https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=90](https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=90)' },
-    { id: 'demo_06', name: 'MINIMAL_0202.JPG', baseName: 'MINIMAL_0202', folderName: '02. Ngoại Cảnh', thumbUrl: '[https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700&q=80](https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=90](https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=90](https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=90)' },
-    { id: 'demo_07', name: 'MINIMAL_0203.JPG', baseName: 'MINIMAL_0203', folderName: '02. Ngoại Cảnh', thumbUrl: '[https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=700&q=80](https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=90](https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=90](https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=90)' },
-    { id: 'demo_08', name: 'MINIMAL_0204.JPG', baseName: 'MINIMAL_0204', folderName: '02. Ngoại Cảnh', thumbUrl: '[https://images.unsplash.com/photo-1529636798458-92182e662485?w=700&q=80](https://images.unsplash.com/photo-1529636798458-92182e662485?w=700&q=80)', fullUrl: '[https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=90](https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=90)', downloadUrl: '[https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=90](https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=90)' }
+    { id: 'demo_01', name: 'MINIMAL_0101.JPG', baseName: 'MINIMAL_0101', folderName: '01. Lễ Gia Tiên', thumbUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=90' },
+    { id: 'demo_02', name: 'MINIMAL_0102.JPG', baseName: 'MINIMAL_0102', folderName: '01. Lễ Gia Tiên', thumbUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90' },
+    { id: 'demo_03', name: 'MINIMAL_0103.JPG', baseName: 'MINIMAL_0103', folderName: '01. Lễ Gia Tiên', thumbUrl: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=90' },
+    { id: 'demo_04', name: 'MINIMAL_0104.JPG', baseName: 'MINIMAL_0104', folderName: '01. Lễ Gia Tiên', thumbUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=90' },
+    { id: 'demo_05', name: 'MINIMAL_0201.JPG', baseName: 'MINIMAL_0201', folderName: '02. Ngoại Cảnh', thumbUrl: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=90' },
+    { id: 'demo_06', name: 'MINIMAL_0202.JPG', baseName: 'MINIMAL_0202', folderName: '02. Ngoại Cảnh', thumbUrl: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=90' },
+    { id: 'demo_07', name: 'MINIMAL_0203.JPG', baseName: 'MINIMAL_0203', folderName: '02. Ngoại Cảnh', thumbUrl: 'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=90' },
+    { id: 'demo_08', name: 'MINIMAL_0204.JPG', baseName: 'MINIMAL_0204', folderName: '02. Ngoại Cảnh', thumbUrl: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=700&q=80', fullUrl: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=90', downloadUrl: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=90' }
 ];
 
 const DEMO_VIDEOS = [
@@ -28,9 +25,9 @@ const DEMO_VIDEOS = [
         id: 'demo_vid_01',
         name: 'MINH_LAN_PREWEDDING_CUT_V1.MP4',
         folderName: '04. Video Highlight',
-        streamUrl: '[https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4](https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4)',
+        streamUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
         embedUrl: '',
-        downloadUrl: '[https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4](https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4)'
+        downloadUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4'
     }
 ];
 
@@ -88,6 +85,17 @@ function getAuthHeaders() {
         'Content-Type': 'application/json',
         'x-session-token': APP_STATE.sessionToken || ''
     };
+}
+
+function getUniqueSelectedPhotoList() {
+    const seenNames = new Set();
+    return APP_STATE.photos.filter(p => {
+        if (!APP_STATE.selectedIds.has(p.id)) return false;
+        const key = p.name.toLowerCase();
+        if (seenNames.has(key)) return false;
+        seenNames.add(key);
+        return true;
+    });
 }
 
 function toggleMobileGridColumns() {
@@ -615,7 +623,15 @@ async function openStudioReportModal(shortId) {
         const data = await res.json();
         if (!res.ok || !data.config) throw new Error('Không tải được dữ liệu đồng bộ của album.');
 
-        const selectedNames = Array.isArray(data.selectedNames) ? data.selectedNames : [];
+        const rawSelectedNames = Array.isArray(data.selectedNames) ? data.selectedNames : [];
+        const seenNames = new Set();
+        const selectedNames = rawSelectedNames.filter(name => {
+            const key = String(name).toLowerCase();
+            if (seenNames.has(key)) return false;
+            seenNames.add(key);
+            return true;
+        });
+
         const feedbacks = Array.isArray(data.videoFeedbacks) ? data.videoFeedbacks : [];
 
         APP_STATE.lastReportSelectedNames = selectedNames;
@@ -680,7 +696,7 @@ function sendReportToLocalFilter(targetSourceMode = 'local') {
     if (targetSourceMode === 'drive' && APP_STATE.lastReportFolderId) {
         const driveInput = document.getElementById('filter-drive-url-input');
         if (driveInput) {
-            driveInput.value = `[https://drive.google.com/drive/folders/$](https://drive.google.com/drive/folders/$){APP_STATE.lastReportFolderId}`;
+            driveInput.value = `https://drive.google.com/drive/folders/${APP_STATE.lastReportFolderId}`;
         }
     }
 
@@ -1227,6 +1243,7 @@ async function listDriveChildren(folderId) {
 async function scanDriveFolderRecursive(rootFolderId, rootFolderName) {
     const photos = [];
     const videos = [];
+    const seenFileNames = new Set();
 
     const rootItems = await listDriveChildren(rootFolderId);
     const subfolders = rootItems.filter(f => f.mimeType === 'application/vnd.google-apps.folder');
@@ -1234,13 +1251,17 @@ async function scanDriveFolderRecursive(rootFolderId, rootFolderName) {
     const processItems = (items, folderLabel) => {
         items.forEach(item => {
             if (item.mimeType.startsWith('image/')) {
+                const normalizedName = `${folderLabel}/${item.name}`.toLowerCase();
+                if (seenFileNames.has(normalizedName)) return;
+                seenFileNames.add(normalizedName);
+
                 const thumbUrl = item.thumbnailLink
                     ? item.thumbnailLink.replace(/=s\d+/, '=s800')
-                    : `[https://drive.google.com/thumbnail?id=$](https://drive.google.com/thumbnail?id=$){item.id}&sz=w800`;
+                    : `https://drive.google.com/thumbnail?id=${item.id}&sz=w800`;
                 const fullUrl = item.thumbnailLink
                     ? item.thumbnailLink.replace(/=s\d+/, '=s2000')
-                    : `[https://drive.google.com/thumbnail?id=$](https://drive.google.com/thumbnail?id=$){item.id}&sz=w2000`;
-                const downloadUrl = item.webContentLink || `[https://drive.google.com/uc?export=download&id=$](https://drive.google.com/uc?export=download&id=$){item.id}`;
+                    : `https://drive.google.com/thumbnail?id=${item.id}&sz=w2000`;
+                const downloadUrl = item.webContentLink || `https://drive.google.com/uc?export=download&id=${item.id}`;
 
                 photos.push({
                     id: item.id,
@@ -1257,8 +1278,8 @@ async function scanDriveFolderRecursive(rootFolderId, rootFolderName) {
                     name: item.name,
                     folderName: folderLabel,
                     streamUrl: `/api/drive-proxy?action=stream&fileId=${encodeURIComponent(item.id)}`,
-                    embedUrl: `[https://drive.google.com/file/d/$](https://drive.google.com/file/d/$){item.id}/preview`,
-                    downloadUrl: item.webContentLink || `[https://drive.google.com/uc?export=download&id=$](https://drive.google.com/uc?export=download&id=$){item.id}`
+                    embedUrl: `https://drive.google.com/file/d/${item.id}/preview`,
+                    downloadUrl: item.webContentLink || `https://drive.google.com/uc?export=download&id=${item.id}`
                 });
             }
         });
@@ -1279,8 +1300,9 @@ function getStorageKey() {
 
 function saveClientSessionState() {
     try {
+        const uniqueSelectedNames = getUniqueSelectedPhotoList().map(p => p.name);
         const payload = {
-            selectedNames: APP_STATE.photos.filter(p => APP_STATE.selectedIds.has(p.id)).map(p => p.name),
+            selectedNames: uniqueSelectedNames,
             videoFeedbacks: APP_STATE.videoFeedbacks
         };
         localStorage.setItem(getStorageKey(), JSON.stringify(payload));
@@ -1295,31 +1317,38 @@ function saveClientSessionState() {
 }
 
 function restoreClientSessionState() {
+    let savedNames = [];
+    let savedFeedbacks = [];
+
     if (APP_STATE.pendingSyncedSelections.length > 0 || APP_STATE.pendingSyncedFeedbacks.length > 0) {
-        const targetSet = new Set(APP_STATE.pendingSyncedSelections.map(n => n.toLowerCase()));
-        APP_STATE.photos.forEach(p => {
-            if (targetSet.has(p.name.toLowerCase()) || targetSet.has(p.baseName.toLowerCase())) {
-                APP_STATE.selectedIds.add(p.id);
+        savedNames = APP_STATE.pendingSyncedSelections;
+        savedFeedbacks = APP_STATE.pendingSyncedFeedbacks;
+    } else {
+        try {
+            const raw = localStorage.getItem(getStorageKey());
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed.selectedNames)) savedNames = parsed.selectedNames;
+                if (Array.isArray(parsed.videoFeedbacks)) savedFeedbacks = parsed.videoFeedbacks;
             }
-        });
-        APP_STATE.videoFeedbacks = [...APP_STATE.pendingSyncedFeedbacks];
-        return;
+        } catch (e) {}
     }
 
-    try {
-        const raw = localStorage.getItem(getStorageKey());
-        if (!raw) return;
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed.selectedNames)) {
-            const nameSet = new Set(parsed.selectedNames.map(n => n.toLowerCase()));
-            APP_STATE.photos.forEach(p => {
-                if (nameSet.has(p.name.toLowerCase())) APP_STATE.selectedIds.add(p.id);
-            });
+    const matchedKeys = new Set();
+    const targetSet = new Set(savedNames.map(n => n.toLowerCase()));
+
+    APP_STATE.photos.forEach(p => {
+        const lowerName = p.name.toLowerCase();
+        const lowerBase = p.baseName.toLowerCase();
+        if ((targetSet.has(lowerName) || targetSet.has(lowerBase)) && !matchedKeys.has(lowerName)) {
+            APP_STATE.selectedIds.add(p.id);
+            matchedKeys.add(lowerName);
         }
-        if (Array.isArray(parsed.videoFeedbacks)) {
-            APP_STATE.videoFeedbacks = parsed.videoFeedbacks;
-        }
-    } catch (e) {}
+    });
+
+    if (savedFeedbacks.length > 0) {
+        APP_STATE.videoFeedbacks = [...savedFeedbacks];
+    }
 }
 
 // ============================================================
@@ -1513,7 +1542,7 @@ function clearAllSelections() {
 }
 
 function updateSelectionCounters() {
-    const count = APP_STATE.selectedIds.size;
+    const count = getUniqueSelectedPhotoList().length;
     const max = APP_STATE.albumConfig.maxSelect || 0;
 
     const countEl = document.getElementById('bar-selected-count');
@@ -1543,7 +1572,7 @@ function updateSelectionCounters() {
 }
 
 function downloadSelectedPhotos() {
-    const selected = APP_STATE.photos.filter(p => APP_STATE.selectedIds.has(p.id));
+    const selected = getUniqueSelectedPhotoList();
     if (selected.length === 0) {
         showToast('Bạn chưa chọn ảnh nào để tải!', 'warning');
         return;
@@ -1915,7 +1944,7 @@ function exitEditorReadOnlyMode() {
 
 async function syncSelectionToServer() {
     if (!APP_STATE.currentAlbumShortId) return true;
-    const selectedNames = APP_STATE.photos.filter(p => APP_STATE.selectedIds.has(p.id)).map(p => p.name);
+    const selectedNames = getUniqueSelectedPhotoList().map(p => p.name);
 
     const res = await fetch(`/api/album-sync?id=${encodeURIComponent(APP_STATE.currentAlbumShortId)}`, {
         method: 'PUT',
@@ -1938,7 +1967,8 @@ function copyEditorReviewLink() {
 // 7. EXPORT MODAL
 // ============================================================
 async function openExportSelectionModal() {
-    const selectedCount = APP_STATE.selectedIds.size;
+    const uniqueSelectedPhotos = getUniqueSelectedPhotoList();
+    const selectedCount = uniqueSelectedPhotos.length;
     const fbCount = APP_STATE.videoFeedbacks.length;
 
     if (selectedCount === 0 && fbCount === 0) {
@@ -1973,7 +2003,7 @@ function updateExportTextarea() {
     const extMode = document.getElementById('export-ext-mode')?.value || 'with-ext';
     const sepMode = document.getElementById('export-sep-mode')?.value || 'newline';
 
-    const selectedPhotos = APP_STATE.photos.filter(p => APP_STATE.selectedIds.has(p.id));
+    const selectedPhotos = getUniqueSelectedPhotoList();
     const formatName = (p) => (extMode === 'no-ext' ? p.baseName : p.name);
 
     let photoSection = '';
@@ -2050,7 +2080,7 @@ function switchFilterSourceMode(mode) {
         // Tự động điền link Drive hiện tại nếu ô nhập đang trống
         const driveInput = document.getElementById('filter-drive-url-input');
         if (driveInput && !driveInput.value && APP_STATE.albumConfig.folderId && APP_STATE.albumConfig.folderId !== 'DEMO_MODE') {
-            driveInput.value = `[https://drive.google.com/drive/folders/$](https://drive.google.com/drive/folders/$){APP_STATE.albumConfig.folderId}`;
+            driveInput.value = `https://drive.google.com/drive/folders/${APP_STATE.albumConfig.folderId}`;
         }
     } else {
         btnLocal.className = 'py-2.5 px-3 rounded-lg text-xs font-semibold bg-champagne-500 text-obsidian-950 transition flex items-center justify-center gap-2';
@@ -2062,7 +2092,7 @@ function switchFilterSourceMode(mode) {
 }
 
 function importCurrentSessionSelections() {
-    const selected = APP_STATE.photos.filter(p => APP_STATE.selectedIds.has(p.id));
+    const selected = getUniqueSelectedPhotoList();
     if (selected.length === 0) {
         showToast('Chưa có ảnh nào được chọn ở Tab Khách!', 'warning');
         return;
